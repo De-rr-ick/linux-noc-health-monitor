@@ -1,0 +1,7 @@
+2026-11-20 08:01:12 INFO Service nginx started successfully
+2026-11-20 08:04:45 WARN High memory usage detected: 82%
+2026-11-20 08:10:03 ERROR Connection timeout to database 10.0.1.54
+2026-11-20 08:12:19 INFO Health check passed on port 443
+2026-11-20 08:15:30 ERROR Failed password for invalid user admin from 192.168.1.99
+2026-11-20 08:18:02 ERROR Connection timeout to database 10.0.1.54
+2026-11-20 08:22:11 WARN Disk space on /var/log reached 88%
